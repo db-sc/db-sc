@@ -2,9 +2,11 @@
 
 Technical Architect with 9+ years building cloud-native systems, 7+ of them in fintech. I design event-driven microservice platforms and, lately, agentic AI and RAG systems that take repetitive work off teams.
 
-I also post short explainers on AI and architecture, one idea at a time.
+I also post short explainers on AI and architecture, one idea at a time. Latest: [RAG or fine-tuning?](https://db-sc.github.io/blog/rag-vs-fine-tuning/) · [What MCP actually does](https://db-sc.github.io/blog/mcp-explained/) · [Kafka or RabbitMQ?](https://db-sc.github.io/blog/kafka-vs-rabbitmq/)
 
-🌐 **[db-sc.github.io](https://db-sc.github.io)** · 💼 **[LinkedIn](https://www.linkedin.com/in/dbalodia)**
+🌐 **[db-sc.github.io](https://db-sc.github.io)** · 💼 **[LinkedIn](https://www.linkedin.com/in/dbalodia)** · ✍️ **[Writing](https://db-sc.github.io/blog/)**
+
+[X](https://x.com/dbalodia) · [YouTube](https://www.youtube.com/@dbalodia) · [Medium](https://medium.com/@dbroxx) · [Quora](https://www.quora.com/profile/Dheeraj-Balodia)
 
 #### What I work on
 - **Agentic AI:** tool calling and orchestration, RAG on Claude and Azure OpenAI, MCP, guardrails and evals
@@ -29,6 +31,6 @@ I also post short explainers on AI and architecture, one idea at a time.
 #### Featured
 - [**rag-eval-harness**](https://github.com/db-sc/rag-eval-harness): compare chunking and retrieval settings with recall@k and MRR, no API keys needed
 - [**mcp-server-starter**](https://github.com/db-sc/mcp-server-starter): a minimal Model Context Protocol server you can plug into Claude Desktop
-- [**db-sc.github.io**](https://github.com/db-sc/db-sc.github.io): my site, plain HTML with a Three.js universe and scroll storytelling
+- [**db-sc.github.io**](https://github.com/db-sc/db-sc.github.io): my site, plain HTML with a Three.js universe, scroll storytelling, a blog and an in-browser "Ask me" search
 
 <sub>Older repos on this profile are learning projects from 2017 onwards. Kept for the record.</sub>
